@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="K-Foods - Healthy Food, Happy Life. Tiffin and catering services.">
+  <title>K-Foods | Healthy Food... Happy Life...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="K-Foods home">
+        <span class="brand-mark">K<span>-</span></span>
+        <span class="brand-name">Foods<small>Healthy Food. Happy Life.</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#menu">Food Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow light">FRESH • TASTY • HEALTHY</p>
+          <h1>Good Food.<br><span>Good Mood.</span></h1>
+          <p class="hero-text">Welcome to K-Foods! We bring you convenient and delicious home-style food, prepared with care and made for your everyday happiness.</p>
+          <div class="hero-actions">
+            <a class="button button-orange" href="#menu">Order / Enquire</a>
+            <a class="button button-outline" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-logo-card">
+          <img src="assets/k-foods-logo.jpg" alt="K-Foods - Healthy Food, Happy Life">
+          <div class="logo-caption"><span>FRESHLY PREPARED</span><span>MADE WITH CARE</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>✦ Fresh ingredients</span><span>✦ Hygienic preparation</span><span>✦ Made with care</span>
+      </div>
+    </section>
+
+    <section class="services-section section" id="services">
+      <div class="service-item"><span class="service-icon">♨</span><div><strong>Freshly Prepared</strong><small>Food made with care</small></div></div>
+      <div class="service-item"><span class="service-icon">✿</span><div><strong>Hygienic Food</strong><small>Clean and quality ingredients</small></div></div>
+      <div class="service-item"><span class="service-icon">♡</span><div><strong>Made with Care</strong><small>Homely taste, every day</small></div></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">TASTY • FRESH • HEALTHY</p>
+        <h2>Our Food Menu</h2>
+        <p>Choose from our fresh, delicious and homely meals, prepared to bring taste and satisfaction to your everyday life.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="breakfast-carousel" aria-label="Breakfast dishes slideshow">
+            <img class="dish-photo breakfast-slide" src="assets/poha.svg" alt="Poha with peanuts, curry leaves and lemon" data-slide="0">
+            <span class="breakfast-caption" id="breakfastCaption">Poha</span>
+            <button class="slide-arrow slide-prev" type="button" aria-label="Previous breakfast dish">‹</button>
+            <button class="slide-arrow slide-next" type="button" aria-label="Next breakfast dish">›</button>
+            <div class="slide-dots" role="group" aria-label="Choose breakfast dish">
+              <button type="button" class="slide-dot active" aria-label="Show Poha" data-index="0"></button>
+              <button type="button" class="slide-dot" aria-label="Show Upma" data-index="1"></button>
+              <button type="button" class="slide-dot" aria-label="Show Idli" data-index="2"></button>
+              <button type="button" class="slide-dot" aria-label="Show Sabudana Khichdi" data-index="3"></button>
+            </div>
+          </div>
+          <h3>Breakfast</h3>
+          <p>Start your day with a fresh and satisfying breakfast.</p>
+          <ul><li>Poha</li><li>Upma</li><li>Idli</li><li>Sabudana Khichdi</li></ul>
+          <a href="#contact" class="button button-dark" data-meal="Breakfast">Enquire for Breakfast</a>
+        </article>
+        <article class="menu-card">
+          <img class="dish-photo" src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/12/13/a9099e4a-9999-4771-860d-3dc4703b4458_38b62c7a-facd-45da-9ea4-34099194db05.jpg" alt="Indian lunch thali with chapati, rice, dal and vegetables">
+          <h3>Lunch Thali</h3>
+          <p>A complete lunch thali with a variety of homely flavours.</p>
+          <ul><li>Chapati / Poli</li><li>2 Bhaji</li><li>Dal and Rice</li><li>Salad and Sweet</li></ul>
+          <a href="#contact" class="button button-dark" data-meal="Lunch Thali">Enquire for Lunch</a>
+        </article>
+        <article class="menu-card">
+          <img class="dish-photo" src="https://b.zmtcdn.com/data/pictures/chains/2/22600762/1773298419db061a93-2e68-41ff-999d-8c86d1dd6364.png" alt="Indian dinner thali with chapati, vegetables and curd">
+          <h3>Dinner Thali</h3>
+          <p>A wholesome dinner thali to end your day deliciously.</p>
+          <ul><li>2 Chapati / Poli</li><li>2 Bhaji</li><li>Dal and Rice</li><li>Salad / Sweet</li></ul>
+          <a href="#contact" class="button button-dark" data-meal="Dinner Thali">Enquire for Dinner</a>
+        </article>
+      </div>
+      <p class="menu-note">Menu items may vary according to the day. Contact us for today's menu and availability.</p>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-logo"><img src="assets/k-foods-logo.jpg" alt="K-Foods logo"></div>
+      <div class="about-copy">
+        <p class="eyebrow">ABOUT K-FOODS</p>
+        <h2>Food that fits your day</h2>
+        <p>At K-Foods, we believe good food makes every day better. We serve fresh, tasty and hygienic meals with the warmth of home-style cooking.</p>
+        <ul class="check-list"><li>Freshly prepared meals</li><li>Homely taste and quality</li><li>Tiffin and catering services</li><li>Care in every serving</li></ul>
+        <a class="button button-dark" href="#contact">Talk to K-Foods</a>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S TALK FOOD</p>
+        <h2>Contact / Enquiry</h2>
+        <p>Get in touch with us for tiffin services, catering bookings, menu details and availability. Send your enquiry using the form.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get in touch</h3>
+          <p>For any enquiry, catering bookings, menu details and availability, send us a message using the form.</p>
+          <div class="contact-detail"><span>☎</span><div><b>Phone / WhatsApp</b><small>Contact us for orders and enquiries</small></div></div>
+          <div class="contact-detail"><span>⌖</span><div><b>Location</b><small>Add your business address here</small></div></div>
+        </div>
+        <form class="enquiry-form" id="enquiryForm">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
+          <label for="meal">Interested in</label>
+          <select id="meal" name="meal" required>
+            <option value="">Select an option</option>
+            <option>Breakfast</option><option>Lunch Thali</option><option>Dinner Thali</option>
+            <option>Tiffin Service</option><option>Catering Services</option><option>Other</option>
+          </select>
+          <label for="requirement">Your requirement</label>
+          <textarea id="requirement" name="requirement" rows="4" placeholder="Tell us about your requirement"></textarea>
+          <button class="button button-green submit-button" type="submit">Send Enquiry on WhatsApp <span>↗</span></button>
+          <small class="form-hint">Your enquiry will open in WhatsApp so you can send it directly to K-Foods.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner"><a class="footer-brand" href="#home">K-Foods</a><span>Healthy Food... Happy Life...</span><a href="#home">Back to top ↑</a></div>
+    <p>© <span id="year"></span> K-Foods. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
